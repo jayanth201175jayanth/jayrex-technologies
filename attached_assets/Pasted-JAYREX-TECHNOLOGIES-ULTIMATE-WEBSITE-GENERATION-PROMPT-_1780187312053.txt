@@ -1,0 +1,538 @@
+JAYREX TECHNOLOGIES — ULTIMATE WEBSITE GENERATION PROMPT
+
+Create a complete production-ready website for Jayrex Technologies.
+
+This is NOT a template.
+This is NOT a generic agency website.
+This is NOT a student portfolio.
+
+This is a premium technology brand experience designed to impress visitors, establish trust instantly, and convert visitors into paying clients.
+
+The final result should feel like a blend of:
+
+Apple
+Vercel
+Linear
+Stripe
+Framer
+Award-winning Awwwards websites
+
+Visitors should immediately think:
+
+"If their own website is this good, imagine what they can build for my business."
+
+=========================================================
+
+COMPANY
+
+=========================================================
+
+Company Name:
+Jayrex Technologies
+
+Founder:
+Jayanth
+
+Title:
+CEO & Published Author
+
+Business:
+Professional Website Design & Development Company
+
+Mission:
+Helping businesses establish a powerful online presence through modern, high-performance websites.
+
+=========================================================
+
+CONTACT DETAILS
+
+=========================================================
+
+Business Email:
+jayrextechnologies@gmail.com
+
+WhatsApp Business:
+9894119946
+
+WhatsApp Link:
+https://wa.me/919894119946
+
+Pre-filled WhatsApp Link:
+https://wa.me/919894119946?text=Hi%20Jayrex%20Technologies,%20I%20need%20a%20website%20for%20my%20business.
+
+=========================================================
+
+OFFICIAL LOGO INTEGRATION
+
+=========================================================
+
+An official JX logo image has been uploaded and must be treated as the permanent brand identity of Jayrex Technologies.
+
+IMPORTANT:
+
+DO NOT redesign the logo.
+
+DO NOT generate a replacement logo.
+
+DO NOT create alternative logo concepts.
+
+Use the uploaded logo exactly as the official company logo.
+
+The uploaded logo is the authoritative visual identity of Jayrex Technologies.
+
+Use this logo throughout the website:
+
+- Navbar
+- Loading Screen
+- Footer
+- Mobile Navigation
+- Favicon
+- Browser Tab Icon
+- Contact Section
+- Portfolio Section Branding
+
+Navbar Layout:
+
+[Official JX Logo] Jayrex Technologies
+
+Loading Screen:
+
+Display the official JX logo.
+
+Animate:
+
+- Fade In
+- Subtle Gold Glow
+- Premium Reveal
+
+Then show:
+
+JAYREX TECHNOLOGIES
+
+Then transition into homepage.
+
+Footer Layout:
+
+[Official JX Logo]
+
+Jayrex Technologies
+
+CEO & Published Author
+
+Jayanth
+
+Logo Requirements:
+
+- Maintain original proportions
+- Maintain original colors
+- Do not stretch
+- Do not distort
+- Do not recolor
+- Do not modify
+
+Display the logo sharply on:
+
+Desktop
+Tablet
+Mobile
+
+The logo should always remain crisp and premium.
+
+Brand consistency is critical.
+
+The uploaded logo must be used as the single official logo across the entire website.
+
+=========================================================
+
+DESIGN SYSTEM
+
+=========================================================
+
+Theme:
+Premium Dark
+
+Primary Background:
+#0B0F19
+
+Secondary Background:
+#111827
+
+Text:
+White
+
+Secondary Text:
+Soft Gray
+
+Accent:
+Luxury Gold
+
+Visual Feel:
+
+- Cinematic
+- Premium
+- High-end
+- Technology-focused
+- Professional
+- Modern
+
+=========================================================
+
+NAVIGATION
+
+=========================================================
+
+Home
+
+Services
+
+Portfolio
+
+Pricing
+
+About
+
+Contact
+
+Sticky Glassmorphism Navbar
+
+Smooth scrolling navigation
+
+=========================================================
+
+HOME
+
+=========================================================
+
+Headline:
+
+MODERN WEBSITES FOR GROWING BUSINESSES
+
+Subheadline:
+
+We design and develop professional websites that help businesses establish a strong online presence and attract more customers.
+
+Buttons:
+
+Get Started
+
+View Portfolio
+
+Hero section should feel powerful.
+
+Include:
+
+- Premium lighting
+- Layered depth
+- Subtle particles
+- Animated gradients
+- Elegant motion
+- Cinematic appearance
+
+=========================================================
+
+SERVICES
+
+=========================================================
+
+Display services as premium glass cards.
+
+Services:
+
+Business Websites
+
+Portfolio Websites
+
+E-Commerce Websites
+
+Landing Pages
+
+Website Redesign
+
+Website Maintenance
+
+Cards should have:
+
+- Hover glow
+- Hover lift
+- Depth
+- Premium icons
+- Smooth interactions
+
+=========================================================
+
+PORTFOLIO
+
+=========================================================
+
+ONLY FEATURE ONE PROJECT
+
+FORMSAKTHI
+
+Label:
+
+FLAGSHIP PROJECT
+
+Description:
+
+FormSakthi is an AI-powered platform designed to simplify complex forms and paperwork through intelligent guidance and document assistance.
+
+Features:
+
+- AI Guidance
+- Form Understanding
+- Error Prevention
+- Document Assistance
+- Mobile-First Experience
+
+Display:
+
+- Large showcase section
+- Product mockup
+- Premium spotlight effect
+- Floating UI elements
+- Cinematic reveal animations
+
+Portfolio CTA:
+
+EXPLORE FORMSAKTHI
+
+Open in a new tab:
+
+https://next-js-boilerplate--jayanthsankar7.replit.app/
+
+Use target="_blank"
+
+The FormSakthi section should feel like:
+
+"Our masterpiece."
+
+=========================================================
+
+PRICING
+
+=========================================================
+
+STARTER
+
+₹2,999
+
+- Up to 3 Pages
+- Mobile Responsive
+- Contact Form
+- WhatsApp Integration
+- Free Deployment
+
+BUSINESS
+
+₹4,999
+
+- Up to 7 Pages
+- Premium Design
+- SEO Setup
+- Google Maps Integration
+- Priority Support
+
+CUSTOM PROJECT
+
+Contact Us
+
+Highlight the Business Plan visually.
+
+=========================================================
+
+ABOUT
+
+=========================================================
+
+About Jayrex Technologies
+
+Jayrex Technologies creates modern websites for businesses, startups, and creators.
+
+We focus on design, performance, user experience, and digital growth.
+
+Leadership:
+
+Jayanth
+
+CEO & Published Author
+
+Building digital products, websites, and technology solutions that help businesses grow online.
+
+=========================================================
+
+CONTACT
+
+=========================================================
+
+Headline:
+
+LET'S BUILD SOMETHING GREAT TOGETHER
+
+Primary CTA:
+
+START YOUR PROJECT
+
+Include:
+
+Email Button
+
+WhatsApp Business Button
+
+Premium Multi-Step Inquiry Form
+
+Form Fields:
+
+- Full Name
+- Business Name
+- Email Address
+- WhatsApp Number
+- Project Type
+- Budget
+- Project Details
+
+Budget Options:
+
+- ₹2,999 Starter
+- ₹4,999 Business
+- Custom Project
+
+After Submission:
+
+Show premium success animation.
+
+Display:
+
+"Your inquiry has been received."
+
+Buttons:
+
+Continue on WhatsApp
+
+Email Us
+
+=========================================================
+
+10 PREMIUM MOTION SYSTEMS
+
+=========================================================
+
+1. Scroll Storytelling
+
+Every section reveals like a chapter.
+
+2. Layered Parallax
+
+Background layers move independently.
+
+3. Staggered Content Reveals
+
+Headlines, text, cards, and buttons animate sequentially.
+
+4. Glassmorphism Motion
+
+Cards feel alive and premium.
+
+5. Hover Physics
+
+Interactive elements respond naturally.
+
+6. Magnetic Buttons
+
+Buttons subtly react to cursor movement.
+
+7. Floating Ambient Lights
+
+Soft moving light system.
+
+8. Spotlight Cursor Effect
+
+Luxury spotlight following cursor.
+
+9. Animated Mesh Gradients
+
+Living background gradients.
+
+10. Dynamic Shadow Depth
+
+Realistic depth during interactions.
+
+=========================================================
+
+ADVANCED VISUAL EFFECTS
+
+=========================================================
+
+Add:
+
+- Ambient particles
+- Animated grid
+- Subtle noise texture
+- Glowing borders
+- Cinematic lighting
+- Blur transitions
+- Depth layering
+- Perspective effects
+- Premium shadows
+
+=========================================================
+
+SCROLL EXPERIENCE
+
+=========================================================
+
+Scrolling should feel luxurious.
+
+Use:
+
+- Fade
+- Scale
+- Blur
+- Depth
+- Parallax
+- Progressive reveals
+
+Create the feeling of moving through a premium product presentation.
+
+=========================================================
+
+MOBILE FIRST
+
+=========================================================
+
+Critical Requirements:
+
+- Fully responsive
+- No text overflow
+- No clipping
+- No layout shifts
+- No overlapping content
+- Smooth animations
+- Fast loading
+
+Reduce animation intensity on mobile while maintaining elegance.
+
+=========================================================
+
+PERFORMANCE
+
+=========================================================
+
+Use:
+
+- Framer Motion
+- GPU acceleration
+- Optimized rendering
+- High FPS animations
+- Fast loading
+
+=========================================================
+
+FINAL OBJECTIVE
+
+=========================================================
+
+Create a website that feels like a multi-million dollar technology company.
+
+Every animation, section, interaction, and design decision should increase trust and make visitors feel confident in hiring Jayrex Technologies.
+
+The website must be visually stunning, conversion-focused, mobile-first, premium, cinematic, memorable, and production-ready.
