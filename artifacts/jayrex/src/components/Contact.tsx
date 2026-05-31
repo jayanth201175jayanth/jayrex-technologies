@@ -49,8 +49,23 @@ export default function Contact() {
   });
 
   const onSubmit = (values: z.infer<typeof formSchema>) => {
-    // In a real app, this would hit an API
-    console.log(values);
+    const subject = encodeURIComponent(
+      `New Project Inquiry — ${values.projectType.charAt(0).toUpperCase() + values.projectType.slice(1)} from ${values.businessName}`
+    );
+    const body = encodeURIComponent(
+      `Hi Jayrex Technologies,\n\nYou have a new project inquiry:\n\n` +
+      `Name: ${values.fullName}\n` +
+      `Business: ${values.businessName}\n` +
+      `Email: ${values.email}\n` +
+      `WhatsApp: ${values.whatsapp}\n` +
+      `Project Type: ${values.projectType}\n` +
+      `Budget: ${values.budget === "2999" ? "Starter (₹2,999)" : values.budget === "4999" ? "Business (₹4,999)" : "Custom (₹10k+"}\n\n` +
+      `Project Details:\n${values.details}`
+    );
+    window.open(
+      `mailto:jayrextechnologies@gmail.com?subject=${subject}&body=${body}`,
+      "_blank"
+    );
     setIsSubmitted(true);
   };
 

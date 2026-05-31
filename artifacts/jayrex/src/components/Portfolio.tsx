@@ -74,18 +74,14 @@ export default function Portfolio() {
             transition={{ duration: 1, ease: "easeOut" }}
             className="order-1 lg:order-2 perspective-1000"
           >
-            <div className="relative rounded-2xl overflow-hidden glass border border-white/10 shadow-2xl p-2 transform-style-3d hover:rotate-y-[-5deg] hover:rotate-x-[5deg] transition-transform duration-700 ease-out">
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent opacity-50" />
-              <div className="relative rounded-xl overflow-hidden bg-background aspect-[4/3] border border-white/5 flex items-center justify-center">
-                {/* Abstract visualization of the app */}
-                <div className="w-full h-full p-8 flex flex-col gap-6 opacity-80">
-                  <div className="w-full h-12 rounded-lg bg-white/5 animate-pulse" />
-                  <div className="w-3/4 h-8 rounded-lg bg-white/5 animate-pulse delay-75" />
-                  <div className="w-full h-full rounded-lg border border-white/10 bg-white/[0.02] flex items-center justify-center relative overflow-hidden">
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(201,168,76,0.2)_0%,transparent_70%)]" />
-                    <div className="text-4xl font-display font-bold text-white/50 tracking-widest">FORMSAKTHI</div>
-                  </div>
-                </div>
+            <div className="relative rounded-2xl overflow-hidden glass border border-white/10 shadow-2xl p-2">
+              <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent opacity-50 pointer-events-none z-10" />
+              <div className="relative rounded-xl overflow-hidden aspect-[4/3]">
+                <img
+                  src="/formsakthi-preview.png"
+                  alt="FormSakthi AI — Bureaucracy, Decoded"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
             </div>
           </motion.div>
