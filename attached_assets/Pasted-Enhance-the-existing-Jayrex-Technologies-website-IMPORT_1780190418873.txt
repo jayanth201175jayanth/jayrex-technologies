@@ -1,0 +1,342 @@
+Enhance the existing Jayrex Technologies website.
+
+IMPORTANT:
+
+Do NOT modify:
+
+- Layout
+- Branding
+- Colors
+- Typography
+- Sections
+- Pricing
+- Portfolio
+- Contact System
+- Logo
+- Navigation
+
+Keep the existing website exactly as it is.
+
+ONLY implement the following premium cinematic sound experience.
+
+=========================================================
+
+PREMIUM CINEMATIC SOUND EXPERIENCE
+
+=========================================================
+
+Create a world-class sound design system for Jayrex Technologies.
+
+The website should feel like a premium technology brand unveiling a revolutionary product.
+
+Sound is ENABLED by default.
+
+Provide a sound toggle in the navbar.
+
+Options:
+
+🔊 Sound On
+
+🔇 Sound Off
+
+Users can disable sound at any time.
+
+All sounds must be elegant, cinematic, modern, premium, and technology-focused.
+
+NO COPYRIGHTED MUSIC.
+
+Create original sound design only.
+
+=========================================================
+
+MASTER AUDIO PHILOSOPHY
+
+=========================================================
+
+The sound experience should feel like:
+
+- Apple Product Launch
+- Tesla Reveal
+- Luxury Technology Brand
+- Premium Product Presentation
+
+NOT:
+
+- Gaming Website
+- Esports Website
+- Cartoon Effects
+- Loud Soundboard Effects
+
+=========================================================
+
+LOADING SCREEN AUDIO
+
+=========================================================
+
+When website loads:
+
+Display official JX logo.
+
+Play a custom cinematic startup audio sting.
+
+Sequence:
+
+1. Deep bass impact
+2. Rising cinematic swell
+3. Futuristic shimmer
+4. Premium gold energy sound
+5. Soft completion tone
+
+Duration:
+
+2–3 seconds
+
+Animation:
+
+JX Logo Appears
+
+↓
+
+Subtle Gold Glow
+
+↓
+
+JAYREX TECHNOLOGIES Appears
+
+↓
+
+Homepage Reveals
+
+IMPORTANT:
+
+Play this full intro sound only on the first visit/session.
+
+Subsequent page refreshes should not replay the full cinematic intro.
+
+=========================================================
+
+BUTTON CLICK SOUNDS
+
+=========================================================
+
+Apply subtle premium clicks to:
+
+- Get Started
+- View Portfolio
+- Explore FormSakthi
+- Contact
+- Pricing CTAs
+- Submit Inquiry
+
+Very subtle.
+
+Modern.
+
+Professional.
+
+=========================================================
+
+NAVIGATION AUDIO
+
+=========================================================
+
+Navbar interactions:
+
+Soft futuristic UI tick.
+
+Extremely subtle.
+
+=========================================================
+
+SECTION TRANSITION AUDIO
+
+=========================================================
+
+DO NOT play sounds continuously while scrolling.
+
+Only trigger subtle transition sounds when major sections become visible:
+
+- Home
+- Services
+- Portfolio
+- Pricing
+- About
+- Contact
+
+Use:
+
+Soft cinematic whoosh.
+
+Volume:
+
+Very low.
+
+=========================================================
+
+PORTFOLIO AUDIO
+
+=========================================================
+
+When FormSakthi section enters viewport:
+
+Play:
+
+Subtle cinematic reveal sound.
+
+When user clicks:
+
+EXPLORE FORMSAKTHI
+
+Play:
+
+Premium futuristic activation sound.
+
+Then open:
+
+https://next-js-boilerplate--jayanthsankar7.replit.app/
+
+in a new tab.
+
+=========================================================
+
+CARD INTERACTION AUDIO
+
+=========================================================
+
+Service Cards
+
+Pricing Cards
+
+Portfolio Cards
+
+Optional:
+
+Tiny glass interaction sound.
+
+Very low volume.
+
+Never distracting.
+
+=========================================================
+
+INQUIRY FORM AUDIO
+
+=========================================================
+
+Field Focus:
+
+Subtle UI interaction sound.
+
+Successful Submission:
+
+Sequence:
+
+Soft click
+
+↓
+
+Success chime
+
+↓
+
+Completion tone
+
+Display success animation simultaneously.
+
+=========================================================
+
+CONTACT SECTION AUDIO
+
+=========================================================
+
+Email Button:
+
+Soft premium click.
+
+WhatsApp Business Button:
+
+Modern communication sound.
+
+Start Your Project Button:
+
+Premium launch sound.
+
+=========================================================
+
+AUDIO + MOTION SYNCHRONIZATION
+
+=========================================================
+
+Synchronize audio with:
+
+- Logo reveal
+- Spotlight effects
+- FormSakthi showcase
+- Success animations
+- Major CTA interactions
+
+Audio must feel connected to motion design.
+
+=========================================================
+
+TECHNICAL REQUIREMENTS
+
+=========================================================
+
+Use:
+
+- Web Audio API
+- Optimized audio assets
+- Lazy-loaded sounds
+- Mobile support
+- Fast loading
+
+No performance degradation.
+
+No audio lag.
+
+=========================================================
+
+VOLUME SYSTEM
+
+=========================================================
+
+Loading Intro:
+70%
+
+Portfolio Reveal:
+25%
+
+Success Sounds:
+35%
+
+Buttons:
+20%
+
+Navigation:
+15%
+
+Hover Effects:
+10%
+
+Keep everything elegant.
+
+=========================================================
+
+FINAL GOAL
+
+=========================================================
+
+The audio experience should make visitors feel like they are entering a premium technology company.
+
+Every sound should increase:
+
+- Trust
+- Excitement
+- Perceived Quality
+
+The experience should feel cinematic, luxurious, futuristic, memorable, and professional.
+
+Do not create a gaming website.
+
+Create a premium technology brand experience.

@@ -21,6 +21,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { useAudio } from "@/contexts/AudioContext";
 
 const formSchema = z.object({
   fullName: z.string().min(2, "Name is required"),
@@ -34,6 +35,7 @@ const formSchema = z.object({
 
 export default function Contact() {
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const { play } = useAudio();
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -49,6 +51,8 @@ export default function Contact() {
   });
 
   const onSubmit = (values: z.infer<typeof formSchema>) => {
+    play("formSuccess");
+
     const subject = encodeURIComponent(
       `New Project Inquiry — ${values.projectType.charAt(0).toUpperCase() + values.projectType.slice(1)} from ${values.businessName}`
     );
@@ -76,7 +80,7 @@ export default function Contact() {
       <div className="container mx-auto px-6 relative z-10 max-w-6xl">
         <div className="grid lg:grid-cols-5 gap-16">
           <div className="lg:col-span-2">
-            <motion.h2 
+            <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -110,8 +114,9 @@ export default function Contact() {
               transition={{ delay: 0.3 }}
               className="space-y-4"
             >
-              <a 
+              <a
                 href="mailto:jayrextechnologies@gmail.com"
+                onClick={() => play("emailClick")}
                 className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group"
               >
                 <div className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -123,10 +128,11 @@ export default function Contact() {
                 </div>
               </a>
 
-              <a 
+              <a
                 href="https://wa.me/919894119946?text=Hi%20Jayrex%20Technologies,%20I%20need%20a%20website%20for%20my%20business."
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => play("whatsAppClick")}
                 className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group"
               >
                 <div className="w-12 h-12 rounded-full bg-[#25D366]/20 flex items-center justify-center group-hover:bg-[#25D366]/30 transition-colors">
@@ -166,7 +172,12 @@ export default function Contact() {
                               <FormItem>
                                 <FormLabel className="text-white/80">Full Name</FormLabel>
                                 <FormControl>
-                                  <Input placeholder="John Doe" className="bg-background/50 border-white/10 text-white focus-visible:ring-primary" {...field} />
+                                  <Input
+                                    placeholder="John Doe"
+                                    className="bg-background/50 border-white/10 text-white focus-visible:ring-primary"
+                                    onFocus={() => play("formFocus")}
+                                    {...field}
+                                  />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -179,7 +190,12 @@ export default function Contact() {
                               <FormItem>
                                 <FormLabel className="text-white/80">Business Name</FormLabel>
                                 <FormControl>
-                                  <Input placeholder="Acme Inc." className="bg-background/50 border-white/10 text-white focus-visible:ring-primary" {...field} />
+                                  <Input
+                                    placeholder="Acme Inc."
+                                    className="bg-background/50 border-white/10 text-white focus-visible:ring-primary"
+                                    onFocus={() => play("formFocus")}
+                                    {...field}
+                                  />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -195,7 +211,13 @@ export default function Contact() {
                               <FormItem>
                                 <FormLabel className="text-white/80">Email Address</FormLabel>
                                 <FormControl>
-                                  <Input type="email" placeholder="john@example.com" className="bg-background/50 border-white/10 text-white focus-visible:ring-primary" {...field} />
+                                  <Input
+                                    type="email"
+                                    placeholder="john@example.com"
+                                    className="bg-background/50 border-white/10 text-white focus-visible:ring-primary"
+                                    onFocus={() => play("formFocus")}
+                                    {...field}
+                                  />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -208,7 +230,12 @@ export default function Contact() {
                               <FormItem>
                                 <FormLabel className="text-white/80">WhatsApp Number</FormLabel>
                                 <FormControl>
-                                  <Input placeholder="+91 98765 43210" className="bg-background/50 border-white/10 text-white focus-visible:ring-primary" {...field} />
+                                  <Input
+                                    placeholder="+91 98765 43210"
+                                    className="bg-background/50 border-white/10 text-white focus-visible:ring-primary"
+                                    onFocus={() => play("formFocus")}
+                                    {...field}
+                                  />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -272,10 +299,11 @@ export default function Contact() {
                             <FormItem>
                               <FormLabel className="text-white/80">Project Details</FormLabel>
                               <FormControl>
-                                <Textarea 
-                                  placeholder="Tell us about your vision, goals, and any specific requirements..." 
-                                  className="min-h-[120px] bg-background/50 border-white/10 text-white focus-visible:ring-primary resize-none" 
-                                  {...field} 
+                                <Textarea
+                                  placeholder="Tell us about your vision, goals, and any specific requirements..."
+                                  className="min-h-[120px] bg-background/50 border-white/10 text-white focus-visible:ring-primary resize-none"
+                                  onFocus={() => play("formFocus")}
+                                  {...field}
                                 />
                               </FormControl>
                               <FormMessage />
@@ -285,6 +313,7 @@ export default function Contact() {
 
                         <button
                           type="submit"
+                          onClick={() => play("buttonClick")}
                           className="w-full py-4 rounded-xl bg-primary text-primary-foreground font-bold text-lg hover:bg-primary/90 transition-all duration-300 hover:shadow-[0_0_20px_rgba(201,168,76,0.3)] flex items-center justify-center gap-2 group"
                         >
                           Send Inquiry
@@ -307,12 +336,13 @@ export default function Contact() {
                     <p className="text-muted-foreground mb-8 max-w-md">
                       Thank you for reaching out to Jayrex Technologies. Our team will review your project details and get back to you within 24 hours.
                     </p>
-                    
+
                     <div className="flex flex-col sm:flex-row gap-4 w-full justify-center">
-                      <a 
+                      <a
                         href="https://wa.me/919894119946"
                         target="_blank"
                         rel="noopener noreferrer"
+                        onClick={() => play("whatsAppClick")}
                         className="px-6 py-3 rounded-full bg-[#25D366] text-white font-medium hover:bg-[#20bd5a] transition-colors flex items-center justify-center gap-2"
                       >
                         <MessageCircle className="w-5 h-5" />

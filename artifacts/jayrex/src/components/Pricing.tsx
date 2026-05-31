@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
+import { useAudio } from "@/contexts/AudioContext";
 
 const plans = [
   {
@@ -12,7 +13,7 @@ const plans = [
       "Contact Form Integration",
       "WhatsApp Chat Button",
       "Free Deployment & Setup",
-      "Basic SEO Setup"
+      "Basic SEO Setup",
     ],
     highlighted: false,
   },
@@ -27,7 +28,7 @@ const plans = [
       "Google Maps Integration",
       "Social Media Links",
       "Performance Optimization",
-      "Priority Email Support"
+      "Priority Email Support",
     ],
     highlighted: true,
   },
@@ -42,15 +43,18 @@ const plans = [
       "CMS Integration",
       "Third-party API Integrations",
       "Custom Animations",
-      "24/7 Dedicated Support"
+      "24/7 Dedicated Support",
     ],
     highlighted: false,
-  }
+  },
 ];
 
 export default function Pricing() {
+  const { play } = useAudio();
+
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
+    play("buttonClick");
     const element = document.querySelector(href);
     if (element) {
       const top = element.getBoundingClientRect().top + window.scrollY - 80;
@@ -62,7 +66,7 @@ export default function Pricing() {
     <section id="pricing" className="py-32 relative bg-background border-y border-white/5">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-20">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -90,9 +94,10 @@ export default function Pricing() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: index * 0.15 }}
-              className={`relative rounded-3xl p-8 ${
-                plan.highlighted 
-                  ? "bg-card border-2 border-primary/50 shadow-[0_0_40px_rgba(201,168,76,0.15)] lg:-translate-y-4" 
+              onMouseEnter={() => play("cardHover")}
+              className={`relative rounded-3xl p-8 cursor-default ${
+                plan.highlighted
+                  ? "bg-card border-2 border-primary/50 shadow-[0_0_40px_rgba(201,168,76,0.15)] lg:-translate-y-4"
                   : "bg-white/5 border border-white/10"
               }`}
             >
@@ -101,15 +106,17 @@ export default function Pricing() {
                   Most Popular
                 </div>
               )}
-              
+
               <div className="mb-8">
                 <h4 className="text-xl font-bold text-white mb-2">{plan.name}</h4>
                 <p className="text-muted-foreground text-sm h-10">{plan.description}</p>
               </div>
-              
+
               <div className="mb-8">
                 <span className="text-4xl font-display font-bold text-white">{plan.price}</span>
-                {plan.price !== "Let's Talk" && <span className="text-muted-foreground ml-2">/project</span>}
+                {plan.price !== "Let's Talk" && (
+                  <span className="text-muted-foreground ml-2">/project</span>
+                )}
               </div>
 
               <ul className="space-y-4 mb-8">

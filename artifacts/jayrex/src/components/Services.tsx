@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { MonitorSmartphone, LayoutDashboard, ShoppingCart, LayoutTemplate, RefreshCcw, Wrench } from "lucide-react";
+import { useAudio } from "@/contexts/AudioContext";
 
 const services = [
   {
@@ -35,11 +36,13 @@ const services = [
 ];
 
 export default function Services() {
+  const { play } = useAudio();
+
   return (
     <section id="services" className="py-32 relative bg-background">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-20">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -76,20 +79,17 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="glass-card p-8 rounded-2xl group relative overflow-hidden"
+              onMouseEnter={() => play("cardHover")}
+              className="glass-card p-8 rounded-2xl group relative overflow-hidden cursor-default"
             >
               <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              
+
               <div className="w-14 h-14 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-primary/10 group-hover:border-primary/30 transition-all duration-300">
                 <service.icon className="w-7 h-7 text-white group-hover:text-primary transition-colors" />
               </div>
-              
-              <h4 className="text-xl font-bold text-white mb-3 font-display">
-                {service.title}
-              </h4>
-              <p className="text-muted-foreground leading-relaxed">
-                {service.description}
-              </p>
+
+              <h4 className="text-xl font-bold text-white mb-3 font-display">{service.title}</h4>
+              <p className="text-muted-foreground leading-relaxed">{service.description}</p>
             </motion.div>
           ))}
         </div>

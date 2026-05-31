@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Volume2, VolumeX } from "lucide-react";
+import { useAudio } from "@/contexts/AudioContext";
 
 const navLinks = [
   { name: "Home", href: "#home" },
@@ -14,23 +15,27 @@ const navLinks = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { soundEnabled, toggleSound, play } = useAudio();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
+    const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
+    play("buttonClick");
     setMobileMenuOpen(false);
     const element = document.querySelector(href);
     if (element) {
       const top = element.getBoundingClientRect().top + window.scrollY - 80;
       window.scrollTo({ top, behavior: "smooth" });
     }
+  };
+
+  const handleSoundToggle = () => {
+    toggleSound();
   };
 
   return (
@@ -40,20 +45,20 @@ export default function Navbar() {
         animate={{ y: 0 }}
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 border-b ${
-          scrolled 
-            ? "glass border-white/10 py-3" 
+          scrolled
+            ? "glass border-white/10 py-3"
             : "bg-transparent border-transparent py-5"
         }`}
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
-          <a 
-            href="#home" 
+          <a
+            href="#home"
             onClick={(e) => scrollToSection(e, "#home")}
             className="flex items-center gap-3 group"
           >
-            <img 
-              src="/jx-logo.png" 
-              alt="JX Logo" 
+            <img
+              src="/jx-logo.png"
+              alt="JX Logo"
               className="w-10 h-10 object-contain group-hover:drop-shadow-[0_0_8px_rgba(201,168,76,0.6)] transition-all duration-300"
             />
             <span className="font-display font-bold text-lg tracking-wider text-white">
@@ -68,13 +73,28 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => scrollToSection(e, link.href)}
+                onMouseEnter={() => play("navHover")}
                 className="text-sm font-medium text-muted-foreground hover:text-white transition-colors relative group"
               >
                 {link.name}
                 <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-primary transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
-            <a 
+
+            {/* Sound Toggle */}
+            <button
+              onClick={handleSoundToggle}
+              title={soundEnabled ? "Sound On" : "Sound Off"}
+              className="w-9 h-9 flex items-center justify-center rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-primary/30 transition-all duration-300 text-white"
+            >
+              {soundEnabled ? (
+                <Volume2 className="w-4 h-4 text-primary" />
+              ) : (
+                <VolumeX className="w-4 h-4 text-white/50" />
+              )}
+            </button>
+
+            <a
               href="#contact"
               onClick={(e) => scrollToSection(e, "#contact")}
               className="px-5 py-2.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-white text-sm font-medium transition-all duration-300 hover:border-primary/50 hover:shadow-[0_0_15px_rgba(201,168,76,0.2)]"
@@ -83,13 +103,26 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Mobile Toggle */}
-          <button 
-            className="md:hidden text-white p-2"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          >
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          {/* Mobile right side: sound toggle + hamburger */}
+          <div className="md:hidden flex items-center gap-2">
+            <button
+              onClick={handleSoundToggle}
+              title={soundEnabled ? "Sound On" : "Sound Off"}
+              className="w-9 h-9 flex items-center justify-center rounded-full bg-white/5 border border-white/10 text-white"
+            >
+              {soundEnabled ? (
+                <Volume2 className="w-4 h-4 text-primary" />
+              ) : (
+                <VolumeX className="w-4 h-4 text-white/50" />
+              )}
+            </button>
+            <button
+              className="text-white p-2"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            >
+              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
       </motion.nav>
 
@@ -124,4 +157,3 @@ export default function Navbar() {
     </>
   );
 }
-

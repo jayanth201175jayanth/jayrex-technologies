@@ -1,16 +1,41 @@
 import { motion } from "framer-motion";
 import { ExternalLink, CheckCircle2 } from "lucide-react";
+import { useEffect, useRef } from "react";
+import { useAudio } from "@/contexts/AudioContext";
 
 export default function Portfolio() {
+  const { play } = useAudio();
+  const sectionRef = useRef<HTMLElement>(null);
+  const revealed = useRef(false);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !revealed.current) {
+          revealed.current = true;
+          play("portfolioReveal");
+        }
+      },
+      { threshold: 0.3 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [play]);
+
+  const handleExplore = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    play("portfolioActivation");
+  };
+
   return (
-    <section id="portfolio" className="py-32 relative overflow-hidden">
-      {/* Background elements */}
+    <section ref={sectionRef} id="portfolio" className="py-32 relative overflow-hidden">
       <div className="absolute inset-0 bg-background" />
       <div className="absolute top-1/2 right-0 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-20">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -47,7 +72,7 @@ export default function Portfolio() {
                 "AI-Powered Form Guidance",
                 "Intelligent Document Assistance",
                 "Proactive Error Prevention",
-                "Seamless Mobile-First Experience"
+                "Seamless Mobile-First Experience",
               ].map((feature, i) => (
                 <li key={i} className="flex items-center gap-3 text-white/90">
                   <CheckCircle2 className="w-5 h-5 text-primary" />
@@ -56,10 +81,11 @@ export default function Portfolio() {
               ))}
             </ul>
 
-            <a 
-              href="https://next-js-boilerplate--jayanthsankar7.replit.app/" 
-              target="_blank" 
+            <a
+              href="https://next-js-boilerplate--jayanthsankar7.replit.app/"
+              target="_blank"
               rel="noopener noreferrer"
+              onClick={handleExplore}
               className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-white text-background font-bold hover:bg-gray-200 transition-colors duration-300 group"
             >
               Explore FormSakthi

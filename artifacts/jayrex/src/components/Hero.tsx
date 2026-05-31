@@ -1,9 +1,13 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
+import { useAudio } from "@/contexts/AudioContext";
 
 export default function Hero() {
+  const { play } = useAudio();
+
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
+    play("buttonClick");
     const element = document.querySelector(href);
     if (element) {
       const top = element.getBoundingClientRect().top + window.scrollY - 80;
@@ -13,7 +17,6 @@ export default function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-grid-white">
-      {/* Background gradients */}
       <div className="absolute inset-0 bg-background/90" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/20 rounded-full blur-[120px] opacity-50 mix-blend-screen pointer-events-none" />
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-[100px] pointer-events-none" />
@@ -36,7 +39,10 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.4 }}
           className="text-5xl md:text-7xl lg:text-8xl font-display font-bold text-white max-w-5xl leading-[1.1] tracking-tight text-balance mb-6"
         >
-          MODERN WEBSITES FOR <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-yellow-200">GROWING BUSINESSES</span>
+          MODERN WEBSITES FOR{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-yellow-200">
+            GROWING BUSINESSES
+          </span>
         </motion.h1>
 
         <motion.p
@@ -72,7 +78,6 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Decorative bottom fade */}
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent pointer-events-none" />
     </section>
   );
