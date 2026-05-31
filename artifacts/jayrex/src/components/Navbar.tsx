@@ -56,8 +56,8 @@ export default function Navbar() {
               alt="JX Logo" 
               className="w-10 h-10 object-contain group-hover:drop-shadow-[0_0_8px_rgba(201,168,76,0.6)] transition-all duration-300"
             />
-            <span className="font-display font-bold text-lg tracking-wider text-white hidden sm:block">
-              JAYREX<span className="text-primary">.</span>
+            <span className="font-display font-bold text-lg tracking-wider text-white">
+              JAYREX<span className="text-primary"> TECHNOLOGIES</span>
             </span>
           </a>
 
