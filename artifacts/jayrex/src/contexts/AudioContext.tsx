@@ -1,7 +1,6 @@
 import {
   createContext,
   useCallback,
-  useContext,
   useEffect,
   useState,
 } from "react";
@@ -19,13 +18,13 @@ export type SoundName =
   | "emailClick"
   | "whatsAppClick";
 
-interface AudioCtx {
+export interface SoundContextType {
   soundEnabled: boolean;
   toggleSound: () => void;
   play: (sound: SoundName) => void;
 }
 
-const AudioContext = createContext<AudioCtx | null>(null);
+export const SoundContext = createContext<SoundContextType | null>(null);
 
 export function AudioProvider({ children }: { children: React.ReactNode }) {
   const [soundEnabled, setSoundEnabled] = useState<boolean>(() => {
@@ -58,53 +57,27 @@ export function AudioProvider({ children }: { children: React.ReactNode }) {
       try {
         await audioEngine.resume();
         switch (sound) {
-          case "buttonClick":
-            audioEngine.playButtonClick();
-            break;
-          case "navHover":
-            audioEngine.playNavHover();
-            break;
-          case "sectionTransition":
-            audioEngine.playSectionTransition();
-            break;
-          case "cardHover":
-            audioEngine.playCardHover();
-            break;
-          case "portfolioReveal":
-            audioEngine.playPortfolioReveal();
-            break;
-          case "portfolioActivation":
-            audioEngine.playPortfolioActivation();
-            break;
-          case "formFocus":
-            audioEngine.playFormFocus();
-            break;
-          case "formSuccess":
-            audioEngine.playFormSuccess();
-            break;
-          case "emailClick":
-            audioEngine.playEmailClick();
-            break;
-          case "whatsAppClick":
-            audioEngine.playWhatsAppClick();
-            break;
+          case "buttonClick": audioEngine.playButtonClick(); break;
+          case "navHover": audioEngine.playNavHover(); break;
+          case "sectionTransition": audioEngine.playSectionTransition(); break;
+          case "cardHover": audioEngine.playCardHover(); break;
+          case "portfolioReveal": audioEngine.playPortfolioReveal(); break;
+          case "portfolioActivation": audioEngine.playPortfolioActivation(); break;
+          case "formFocus": audioEngine.playFormFocus(); break;
+          case "formSuccess": audioEngine.playFormSuccess(); break;
+          case "emailClick": audioEngine.playEmailClick(); break;
+          case "whatsAppClick": audioEngine.playWhatsAppClick(); break;
         }
       } catch {
-        // Audio failed silently — never crash the UI
+        // Silently ignore audio errors
       }
     },
     [soundEnabled]
   );
 
   return (
-    <AudioContext.Provider value={{ soundEnabled, toggleSound, play }}>
+    <SoundContext.Provider value={{ soundEnabled, toggleSound, play }}>
       {children}
-    </AudioContext.Provider>
+    </SoundContext.Provider>
   );
-}
-
-export function useAudio() {
-  const ctx = useContext(AudioContext);
-  if (!ctx) throw new Error("useAudio must be used within AudioProvider");
-  return ctx;
 }

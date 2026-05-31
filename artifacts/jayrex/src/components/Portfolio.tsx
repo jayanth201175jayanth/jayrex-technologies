@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ExternalLink, CheckCircle2 } from "lucide-react";
 import { useEffect, useRef } from "react";
-import { useAudio } from "@/contexts/AudioContext";
+import { useAudio } from "@/hooks/useAudio";
 
 export default function Portfolio() {
   const { play } = useAudio();

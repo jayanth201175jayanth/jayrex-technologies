@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { MonitorSmartphone, LayoutDashboard, ShoppingCart, LayoutTemplate, RefreshCcw, Wrench } from "lucide-react";
-import { useAudio } from "@/contexts/AudioContext";
+import { useAudio } from "@/hooks/useAudio";
 
 const services = [
   {

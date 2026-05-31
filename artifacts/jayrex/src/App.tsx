@@ -13,7 +13,8 @@ import Pricing from "@/components/Pricing";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import { AudioProvider, useAudio } from "@/contexts/AudioContext";
+import { AudioProvider } from "@/contexts/AudioContext";
+import { useAudio } from "@/hooks/useAudio";
 
 const queryClient = new QueryClient();
 
